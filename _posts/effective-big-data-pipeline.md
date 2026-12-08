@@ -1,2 +1,0 @@
-# Effective Big Data Pipeline
-
